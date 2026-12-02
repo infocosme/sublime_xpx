@@ -1,5 +1,14 @@
 [
 	{
+		"caption": "XPX: Aide",
+		"command": "xpx_help"
+	},
+	{
+		"caption": "XPX: Aide en ligne (GitHub)",
+		"command": "open_url",
+		"args": { "url": "https://github.com/infocosme/sublime_xpx#readme" }
+	},
+	{
 		"caption": "XPX: Fermer les balises inline par « /> »",
 		"command": "xpx_close_inline_tags"
 	},

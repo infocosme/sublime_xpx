@@ -9,6 +9,33 @@ auprès d'Infocosme. Documentation : https://www.xpx-technologies.net/balise_xpx
 La version 1.5.0 est une réécriture complète du package, conforme aux conventions actuelles
 de Sublime Text 4.
 
+## Aide-mémoire
+
+Cette aide s'ouvre dans Sublime Text : **Preferences › Package Settings › XPX › Aide (README)**,
+ou `Ctrl+Maj+P` › « XPX: Aide ». Pour la lire mise en forme dans le navigateur (page GitHub) :
+**Preferences › Package Settings › XPX › Aide en ligne (GitHub)**, ou `Ctrl+Maj+P` ›
+« XPX: Aide en ligne (GitHub) ».
+
+| Pour… | Faire |
+|---|---|
+| Lister les fonctions du fichier | `Ctrl+R`, ou clic droit › « Show Function » |
+| Lister les fonctions du projet | `Ctrl+Maj+R` |
+| Aller à la définition (fonction, variable, fichier d'un include) | `F12` |
+| Lister les appels d'une fonction | `Maj+F12` |
+| Revenir en arrière | `Alt+-` |
+| Voir la définition, la valeur ou la documentation | survol à la souris (fonction, variable, chemin d'include, balise XPX) |
+| Compléter une balise, un attribut, une valeur, une fonction | `<`, puis la liste de complétion ; `$` pour les variables internes |
+| Insérer un raccourci | `debugn`, `debugo`, `debuga20`, `setd0`, `setd1`, `setsql0`, `setsql1`, `whilei`, puis `Tab` |
+| Fermer la dernière balise ouverte | taper `</` |
+| Commenter / décommenter | `Ctrl+/` |
+| Ajouter ` />` aux balises inline | `Ctrl+Maj+P` › « XPX: Fermer les balises inline par « /> » » |
+| Debug : revenir au code source | `F12` sur une ligne du `.debug` |
+| Debug : suivre une variable | clic droit › « XPX Debug : suivre cette variable », ou `Ctrl+Maj+P` › « XPX Debug: Suivre une variable » |
+| Debug : effacer le suivi | `Ctrl+Maj+P` › « XPX Debug: Effacer le suivi de variable » |
+| Modifier les réglages / raccourcis | Preferences › Package Settings › XPX › Settings / Key Bindings |
+
+Toutes les commandes XPX : `Ctrl+Maj+P`, puis taper « XPX ».
+
 ## Installation
 
 Avec **Package Control** : `Ctrl+Maj+P` › « Package Control: Install Package » › **XPX**.
@@ -40,6 +67,10 @@ Les fichiers `.xpx` et `.phc` s'ouvrent automatiquement avec la syntaxe XPX.
 | Aller à la définition d'une fonction (`exec="…"`) | `F12` |
 | Liste des appels d'une fonction | `Maj+F12` |
 | Revenir en arrière | `Alt+-` |
+
+Au **clic droit** dans un fichier XPX, le sous-menu **« Show Function »** liste les fonctions
+définies dans le fichier, dans leur ordre d'apparition : un clic sur un nom affiche la fonction
+au centre de l'écran et y place le curseur (`Alt+-` pour revenir).
 
 Au **survol** d'un nom de fonction :
 - sur un appel `exec="…"` : lien vers la définition (avertissement si plusieurs définitions) ;

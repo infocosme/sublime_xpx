@@ -25,6 +25,16 @@
 									"default": "[\n\t$0\n]\n"
 								}
 							},
+							{ "caption": "-" },
+							{
+								"caption": "Aide (README)",
+								"command": "xpx_help"
+							},
+							{
+								"caption": "Aide en ligne (GitHub)",
+								"command": "open_url",
+								"args": { "url": "https://github.com/infocosme/sublime_xpx#readme" }
+							},
 						]
 					},
 				]
